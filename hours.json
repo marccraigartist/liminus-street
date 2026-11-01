@@ -1,0 +1,724 @@
+{
+ "root": "LIMINUS STREET",
+ "started": "2026-11-01T19:00:00Z",
+ "hours": [
+  {
+   "hour": "2026-11-01T19",
+   "tick": -6,
+   "generation": -1,
+   "image": "hours/2026-11-01T19.jpg",
+   "walls": {
+    "1A": [],
+    "2A": [],
+    "3A": [],
+    "4A": [],
+    "1X": [],
+    "2X": [],
+    "3X": [],
+    "4X": []
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-01T20",
+   "tick": -5,
+   "generation": -1,
+   "image": "hours/2026-11-01T20.jpg",
+   "walls": {
+    "1A": [],
+    "2A": [],
+    "3A": [],
+    "4A": [],
+    "1X": [],
+    "2X": [],
+    "3X": [],
+    "4X": []
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-01T21",
+   "tick": -4,
+   "generation": -1,
+   "image": "hours/2026-11-01T21.jpg",
+   "walls": {
+    "1A": [],
+    "2A": [],
+    "3A": [],
+    "4A": [],
+    "1X": [],
+    "2X": [],
+    "3X": [],
+    "4X": []
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-01T22",
+   "tick": -3,
+   "generation": -1,
+   "image": "hours/2026-11-01T22.jpg",
+   "walls": {
+    "1A": [
+     {
+      "name": "XARUX",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "2A": [
+     {
+      "name": "ECORI",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "3A": [
+     {
+      "name": "OCEJ",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "4A": [
+     {
+      "name": "ZESAZ",
+      "style": "burner",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "1X": [
+     {
+      "name": "TASO",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "2X": [
+     {
+      "name": "OGEXU",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "3X": [
+     {
+      "name": "EXOJ",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     }
+    ],
+    "4X": [
+     {
+      "name": "UCOL",
+      "style": "pixo",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     }
+    ]
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-01T23",
+   "tick": -2,
+   "generation": -1,
+   "image": "hours/2026-11-01T23.jpg",
+   "walls": {
+    "1A": [
+     {
+      "name": "XARUX",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "SIZ",
+      "style": "throwup",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "2A": [
+     {
+      "name": "ECORI",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "EDI",
+      "style": "wildstyle",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "3A": [
+     {
+      "name": "OCEJ",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "KAXO",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "4A": [
+     {
+      "name": "ZESAZ",
+      "style": "burner",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "FECUD",
+      "style": "blockbuster",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "1X": [
+     {
+      "name": "TASO",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "LOGE",
+      "style": "stencil",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "2X": [
+     {
+      "name": "OGEXU",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "TEBUV",
+      "style": "threed",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "3X": [
+     {
+      "name": "EXOJ",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "JETAR",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     }
+    ],
+    "4X": [
+     {
+      "name": "UCOL",
+      "style": "pixo",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "DAB",
+      "style": "character",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     }
+    ]
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-02T00",
+   "tick": -1,
+   "generation": -1,
+   "image": "hours/2026-11-02T00.jpg",
+   "walls": {
+    "1A": [
+     {
+      "name": "XARUX",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "SIZ",
+      "style": "throwup",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "KAMEP",
+      "style": "burner",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "2A": [
+     {
+      "name": "ECORI",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "EDI",
+      "style": "wildstyle",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "JUPU",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "3A": [
+     {
+      "name": "OCEJ",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "KAXO",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "NEKO",
+      "style": "wildstyle",
+      "crew": "VEO",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "4A": [
+     {
+      "name": "ZESAZ",
+      "style": "burner",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "FECUD",
+      "style": "blockbuster",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "ABOMA",
+      "style": "throwup",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "1X": [
+     {
+      "name": "TASO",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "LOGE",
+      "style": "stencil",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "TUV",
+      "style": "pixo",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "2X": [
+     {
+      "name": "OGEXU",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "TEBUV",
+      "style": "threed",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "JIGEP",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "3X": [
+     {
+      "name": "EXOJ",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "JETAR",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "ECONU",
+      "style": "threed",
+      "crew": "VEO",
+      "born": -1,
+      "joe": false
+     }
+    ],
+    "4X": [
+     {
+      "name": "UCOL",
+      "style": "pixo",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "DAB",
+      "style": "character",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "CUXAL",
+      "style": "stencil",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     }
+    ]
+   },
+   "joe": 0,
+   "k_in": 0
+  },
+  {
+   "hour": "2026-11-02T01",
+   "tick": 0,
+   "generation": 0,
+   "image": "hours/2026-11-02T01.jpg",
+   "walls": {
+    "1A": [
+     {
+      "name": "XARUX",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "SIZ",
+      "style": "throwup",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "KAMEP",
+      "style": "burner",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "OVEVO",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "2A": [
+     {
+      "name": "ECORI",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "EDI",
+      "style": "wildstyle",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "JUPU",
+      "style": "throwup",
+      "crew": "FDS",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "ODIC",
+      "style": "wildstyle",
+      "crew": "FDS",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "3A": [
+     {
+      "name": "OCEJ",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "KAXO",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "NEKO",
+      "style": "wildstyle",
+      "crew": "VEO",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "VUPUJ",
+      "style": "wildstyle",
+      "crew": "TNC",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "4A": [
+     {
+      "name": "ZESAZ",
+      "style": "burner",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "FECUD",
+      "style": "blockbuster",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "ABOMA",
+      "style": "throwup",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "ODOZU",
+      "style": "softie",
+      "crew": "HMP",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "1X": [
+     {
+      "name": "TASO",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "LOGE",
+      "style": "stencil",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "TUV",
+      "style": "pixo",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "NAG",
+      "style": "threed",
+      "crew": "TNC",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "2X": [
+     {
+      "name": "OGEXU",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "TEBUV",
+      "style": "threed",
+      "crew": "FDS",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "JIGEP",
+      "style": "stencil",
+      "crew": "FDS",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "EBE",
+      "style": "threed",
+      "crew": "FDS",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "3X": [
+     {
+      "name": "EXOJ",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "JETAR",
+      "style": "threed",
+      "crew": "TNC",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "ECONU",
+      "style": "threed",
+      "crew": "VEO",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "SATIK",
+      "style": "threed",
+      "crew": "TNC",
+      "born": 0,
+      "joe": false
+     }
+    ],
+    "4X": [
+     {
+      "name": "UCOL",
+      "style": "pixo",
+      "crew": "VEO",
+      "born": -3,
+      "joe": false
+     },
+     {
+      "name": "DAB",
+      "style": "character",
+      "crew": "SZF",
+      "born": -2,
+      "joe": false
+     },
+     {
+      "name": "CUXAL",
+      "style": "stencil",
+      "crew": "TNC",
+      "born": -1,
+      "joe": false
+     },
+     {
+      "name": "XOVA",
+      "style": "tag",
+      "crew": "HMP",
+      "born": 0,
+      "joe": false
+     }
+    ]
+   },
+   "joe": 0,
+   "k_in": 6
+  }
+ ]
+}
