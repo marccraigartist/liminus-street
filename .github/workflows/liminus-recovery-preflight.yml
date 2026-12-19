@@ -82,5 +82,15 @@ jobs:
           (cd "$root/engine/recovery" && python -m unittest -q test_recovery_guard.py) >>"$root/private.log" 2>&1 || { echo "FAIL: guard fixture tests."; exit 1; }
           echo "PASS: guard fixture tests."
           # Every replay is in a disposable local copy with no push operations.
-          python "$root/engine/recovery/recovery_guard.py" preflight --engine "$root/engine" --state "$root/state" --site "$root/site" >>"$root/private.log" 2>&1 || { echo "FAIL: exact original-vs-guarded replay comparison; no publication attempted."; exit 1; }
+          replay_rc=0
+          python "$root/engine/recovery/recovery_guard.py" preflight --engine "$root/engine" --state "$root/state" --site "$root/site" >>"$root/private.log" 2>&1 || replay_rc=$?
+          if (( replay_rc != 0 )); then
+            # Only a closed numeric code can leave this step. Never print private.log.
+            if (( (replay_rc >= 81 && replay_rc <= 98) || (replay_rc >= 111 && replay_rc <= 128) || (replay_rc >= 140 && replay_rc <= 145) )); then
+              echo "FAIL: replay diagnostic code $replay_rc; no publication attempted."
+            else
+              echo "FAIL: unclassified replay failure; no publication attempted."
+            fi
+            exit 1
+          fi
           echo "PASS: preflight byte comparison. No state or public artwork was published."
