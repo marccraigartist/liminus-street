@@ -19,7 +19,7 @@ jobs:
         uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.13.18'
-      - name: Replay three consecutive hours in three disposable copies (no publishing)
+      - name: Diagnose three consecutive hours in disposable copies (no publishing)
         shell: bash
         env:
           ENGINE_REPOSITORY: ${{ secrets.LIMINUS_RECOVERY_ENGINE_REPO }}
@@ -89,19 +89,48 @@ jobs:
           python - "$root/receipt.json" "$replay_rc" <<'PYRECEIPT' || receipt_rc=$?
           import json,sys
           from pathlib import Path
+          categories={0:"equal",1:"typed difference",2:"different types",3:"different scalar bits/value",
+              4:"different alias relation",5:"different collection length",6:"different ordered dictionary key",
+              7:"different unordered membership",8:"different array dtype",9:"different array shape/strides",
+              10:"different storage flags",11:"different array/buffer bytes",12:"different backing/offset",
+              13:"different RNG state",40:"unsupported graph",41:"unsupported key",42:"ambiguous set keys",
+              43:"unsupported dtype",44:"unsupported backing storage",45:"unsupported memoryview",
+              46:"unsupported engine slots",47:"unsupported NumPy object",48:"unsupported builtin",
+              49:"unsupported engine object",50:"unsupported other object",51:"recursion limit",
+              52:"checkpoint/import/attribute error",53:"memory limit",54:"other comparator exception",
+              55:"anchor diagnostic not reached"}
+          def valid_code(v):
+              return type(v) is int and v in categories
+          def yes(v):
+              return "equal" if v else "different"
           try:
               p=Path(sys.argv[1]); rc=int(sys.argv[2])
-              if not p.is_file() or p.stat().st_size>2048: raise ValueError()
-              rows=json.loads(p.read_text())
-              if type(rows) is not list or len(rows)>3 or (rc==0 and len(rows)!=3): raise ValueError()
+              if not p.is_file() or p.stat().st_size>4096: raise ValueError()
+              receipt=json.loads(p.read_text())
+              if type(receipt) is not dict or set(receipt)!={"anchor_graph","hours"}: raise ValueError()
+              anchor=receipt["anchor_graph"]; rows=receipt["hours"]
+              if not valid_code(anchor) or type(rows) is not list or len(rows)>3: raise ValueError()
+              if rc in (0,154) and len(rows)!=3: raise ValueError()
+              failed=anchor!=0
               for i,row in enumerate(rows,1):
-                  if type(row) is not dict or set(row)!={"hour","cross_seed_pickle_bytes_equal","set_iteration_difference"}: raise ValueError()
+                  names={"hour","same_graph","cross_graph","cross_site_equal","cross_walls_equal","cross_seed_pickle_bytes_equal","set_iteration_difference"}
+                  if type(row) is not dict or set(row)!=names: raise ValueError()
                   if type(row["hour"]) is not int or row["hour"]!=i: raise ValueError()
-                  if any(type(row[k]) is not bool for k in ("cross_seed_pickle_bytes_equal","set_iteration_difference")): raise ValueError()
+                  if not valid_code(row["same_graph"]) or not valid_code(row["cross_graph"]): raise ValueError()
+                  if any(type(row[k]) is not bool for k in ("cross_site_equal","cross_walls_equal","cross_seed_pickle_bytes_equal")): raise ValueError()
+                  if row["cross_graph"]==0:
+                      if type(row["set_iteration_difference"]) is not bool: raise ValueError()
+                  elif row["set_iteration_difference"] is not None: raise ValueError()
+                  failed=failed or row["same_graph"]!=0 or row["cross_graph"]!=0 or not row["cross_site_equal"] or not row["cross_walls_equal"]
+              if (rc==0 and failed) or (rc==154 and not failed): raise ValueError()
+              print(f"STATUS: pinned anchor self-comparison: {categories[anchor]} (code {anchor}).")
               for i,row in enumerate(rows,1):
-                  print(f"PASS: consecutive replay {i}/3: same-seed bytes, cross-seed site/walls and supported typed state.")
-                  print("STATUS: cross-seed checkpoint bytes "+("equal" if row["cross_seed_pickle_bytes_equal"] else "different")+".")
-                  print("STATUS: unordered collection iteration "+("different" if row["set_iteration_difference"] else "equal")+".")
+                  print(f"PASS: consecutive replay {i}/3: same-seed public site, walls and checkpoint serialization.")
+                  print(f"STATUS: replay {i}/3 same-seed typed graph: {categories[row['same_graph']]} (code {row['same_graph']}).")
+                  print(f"STATUS: replay {i}/3 cross-seed site {yes(row['cross_site_equal'])}; walls {yes(row['cross_walls_equal'])}; checkpoint bytes {yes(row['cross_seed_pickle_bytes_equal'])}.")
+                  print(f"STATUS: replay {i}/3 cross-seed typed graph: {categories[row['cross_graph']]} (code {row['cross_graph']}).")
+                  if row["cross_graph"]==0:
+                      print("STATUS: unordered collection iteration "+("different" if row["set_iteration_difference"] else "equal")+".")
           except Exception:
               print("FAIL: closed receipt validation.")
               raise SystemExit(1) from None
@@ -116,4 +145,4 @@ jobs:
             exit 1
           fi
           test "$receipt_rc" -eq 0 || exit 1
-          echo "PASS: all three consecutive replays and scoped state comparisons. No state or public artwork was published."
+          echo "PASS: all three consecutive replays, anchor and scoped state comparisons. No state or public artwork was published."
