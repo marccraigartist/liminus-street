@@ -3,368 +3,6 @@
  "started": "2026-11-01T19:00:00Z",
  "hours": [
   {
-   "hour": "2026-12-27T20",
-   "tick": 1339,
-   "generation": 111,
-   "image": "hours/2026-12-27T20.jpg",
-   "walls": {
-    "1A": [
-     {
-      "name": "NAAAASR",
-      "style": "throwup+wildstyle+stencil",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "AAAAA",
-      "style": "threed+wildstyle+character+throwup",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "RIIIZI",
-      "style": "tag+throwup",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "UNTFON",
-      "style": "softie+pixo+wildstyle",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "EEEEEEG",
-      "style": "wildstyle+threed+pixo+throwup",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "EPBOJBE",
-      "style": "stencil+extinguisher",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "2A": [
-     {
-      "name": "IINCD",
-      "style": "blockbuster+softie",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "OOOOO",
-      "style": "wildstyle+throwup+tag",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "MEEEEEVJ",
-      "style": "stencil",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "DIII",
-      "style": "burner+threed+stencil+throwup+blockbuster+pixo",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "KOJLLU",
-      "style": "character",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "UUJUUSPI",
-      "style": "pixo+tag",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "3A": [
-     {
-      "name": "UPCEE",
-      "style": "tag+anti+blockbuster",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "FOBTED",
-      "style": "stencil",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "ETLAG",
-      "style": "tag+throwup+pixo",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "FEETOO",
-      "style": "wildstyle+stencil+softie",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "EEEEEIIS",
-      "style": "burner+stencil+tag+wildstyle",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "GAAAAAAT",
-      "style": "burner+stencil+throwup",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "4A": [
-     {
-      "name": "LAAJ",
-      "style": "throwup+stencil+burner+softie",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "UUUUPP",
-      "style": "pixo+stencil+character",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "EEEEVONE",
-      "style": "blockbuster+extinguisher+anti+burner+threed",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "GOLOXI",
-      "style": "pixo+anti+softie+extinguisher",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "OOOO",
-      "style": "pixo+blockbuster+tag+character",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "AAAAAA",
-      "style": "anti+stencil+wildstyle+tag+softie",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "1X": [
-     {
-      "name": "NAAAAS",
-      "style": "throwup+wildstyle+pixo",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "AAAAA",
-      "style": "threed+wildstyle+character+throwup",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "SIIIVI",
-      "style": "tag+throwup",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "MUNTFO",
-      "style": "softie+pixo",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "EEEEEED",
-      "style": "pixo+throwup+tag",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "KEPGONSL",
-      "style": "stencil+extinguisher+softie+tag+character",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "2X": [
-     {
-      "name": "IIIRT",
-      "style": "blockbuster",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "MMOOOOO",
-      "style": "wildstyle",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "FEEEEK",
-      "style": "pixo+throwup+character+softie",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "DIIIIK",
-      "style": "burner+threed+stencil+throwup+blockbuster+pixo",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "KOJLLU",
-      "style": "character",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "UUGTEI",
-      "style": "wildstyle",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "3X": [
-     {
-      "name": "ZUPCEE",
-      "style": "tag+anti+blockbuster",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": true
-     },
-     {
-      "name": "FOBBTEXX",
-      "style": "stencil",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "GEVAS",
-      "style": "wildstyle+extinguisher",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": true
-     },
-     {
-      "name": "VEEKKOF",
-      "style": "wildstyle+stencil+softie",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": false
-     },
-     {
-      "name": "EEEEIISF",
-      "style": "burner+stencil+tag",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "GAAAAAAT",
-      "style": "burner+stencil+throwup",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": false
-     }
-    ],
-    "4X": [
-     {
-      "name": "LAAJK",
-      "style": "throwup+stencil+burner",
-      "crew": "FDS",
-      "born": 1334,
-      "joe": false
-     },
-     {
-      "name": "UUUUPN",
-      "style": "pixo+stencil+character",
-      "crew": "FDS",
-      "born": 1335,
-      "joe": false
-     },
-     {
-      "name": "EEEEEGOO",
-      "style": "blockbuster+extinguisher+anti",
-      "crew": "FDS",
-      "born": 1336,
-      "joe": false
-     },
-     {
-      "name": "OVOOOIIS",
-      "style": "pixo+throwup+burner+wildstyle+extinguisher",
-      "crew": "FDS",
-      "born": 1337,
-      "joe": true
-     },
-     {
-      "name": "JOOOOO",
-      "style": "pixo+blockbuster+threed",
-      "crew": "FDS",
-      "born": 1338,
-      "joe": false
-     },
-     {
-      "name": "DAAAAER",
-      "style": "anti+stencil+wildstyle+tag+softie",
-      "crew": "FDS",
-      "born": 1339,
-      "joe": true
-     }
-    ]
-   },
-   "joe": 1367,
-   "k_in": 10718
-  },
-  {
    "hour": "2026-12-27T21",
    "tick": 1340,
    "generation": 111,
@@ -26065,6 +25703,368 @@
    },
    "joe": 1439,
    "k_in": 11286
+  },
+  {
+   "hour": "2026-12-30T20",
+   "tick": 1411,
+   "generation": 117,
+   "image": "hours/2026-12-30T20.jpg",
+   "walls": {
+    "1A": [
+     {
+      "name": "AAAAA",
+      "style": "throwup+wildstyle+stencil",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": true
+     },
+     {
+      "name": "AAAAA",
+      "style": "threed+wildstyle+character+throwup",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "SIIIC",
+      "style": "tag+throwup+burner",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": true
+     },
+     {
+      "name": "UNNGF",
+      "style": "softie+pixo",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "NEEEEEES",
+      "style": "wildstyle+threed+pixo+throwup",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "KKECGON",
+      "style": "stencil+extinguisher+softie+tag+character",
+      "crew": "HMP",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "2A": [
+     {
+      "name": "IINDP",
+      "style": "blockbuster+stencil+tag",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "VOOOO",
+      "style": "throwup+tag",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "FEEEERO",
+      "style": "pixo+throwup+character+softie",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "RDIIIIK",
+      "style": "burner+threed+stencil+throwup+blockbuster+pixo",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "ROJLLLU",
+      "style": "character+blockbuster",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "UUUJUUS",
+      "style": "softie",
+      "crew": "HMP",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "3A": [
+     {
+      "name": "ZUPCEROK",
+      "style": "tag+anti+blockbuster",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "OBTE",
+      "style": "stencil",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "ELLAEES",
+      "style": "tag+throwup",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "KEEKKKKO",
+      "style": "wildstyle+stencil+softie",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "EEEEE",
+      "style": "burner+stencil",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "SAAAAAA",
+      "style": "stencil+throwup",
+      "crew": "ABC",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "4A": [
+     {
+      "name": "LAAAF",
+      "style": "throwup+stencil+burner+softie+pixo",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "UUUUUUP",
+      "style": "pixo+stencil+character",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "EEEEEEXO",
+      "style": "blockbuster+extinguisher+anti+burner+throwup",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "GOLOX",
+      "style": "pixo+anti+softie+extinguisher+stencil",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "OOOOI",
+      "style": "pixo+blockbuster+tag+character",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "AAAAAAA",
+      "style": "anti+stencil+wildstyle+tag+softie",
+      "crew": "ABC",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "1X": [
+     {
+      "name": "FAAAA",
+      "style": "throwup+wildstyle+stencil",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "AAAAA",
+      "style": "threed+wildstyle+character+throwup",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "SIIIVS",
+      "style": "tag+throwup",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "UNNGF",
+      "style": "softie+pixo",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "EEEEEE",
+      "style": "wildstyle+threed+pixo+throwup",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "KKECGON",
+      "style": "stencil+extinguisher+softie+tag+character",
+      "crew": "HMP",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "2X": [
+     {
+      "name": "IINDPR",
+      "style": "blockbuster+tag",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": true
+     },
+     {
+      "name": "ROOOO",
+      "style": "wildstyle+throwup+tag",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": true
+     },
+     {
+      "name": "EEEEE",
+      "style": "pixo+throwup+character+softie",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "IIIIISES",
+      "style": "burner+threed+stencil+throwup+blockbuster+pixo",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "KOJLLU",
+      "style": "character+blockbuster+stencil",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "UUDJE",
+      "style": "wildstyle",
+      "crew": "HMP",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "3X": [
+     {
+      "name": "UPCEISM",
+      "style": "tag+anti+blockbuster",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "FOBBTE",
+      "style": "stencil",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "GERAA",
+      "style": "wildstyle",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "KEEKKKO",
+      "style": "wildstyle+stencil+softie",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "EEEEE",
+      "style": "burner+stencil+tag+wildstyle",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "SAAAAAAT",
+      "style": "stencil+throwup",
+      "crew": "ABC",
+      "born": 1411,
+      "joe": false
+     }
+    ],
+    "4X": [
+     {
+      "name": "LAAAF",
+      "style": "throwup+stencil+burner+softie+pixo",
+      "crew": "HMP",
+      "born": 1406,
+      "joe": false
+     },
+     {
+      "name": "XUUUUUPR",
+      "style": "pixo+stencil+character+blockbuster",
+      "crew": "HMP",
+      "born": 1407,
+      "joe": false
+     },
+     {
+      "name": "PEEEEEEZ",
+      "style": "blockbuster+extinguisher+anti+burner+throwup+character",
+      "crew": "HMP",
+      "born": 1408,
+      "joe": false
+     },
+     {
+      "name": "OROOOI",
+      "style": "pixo+throwup+burner+wildstyle+extinguisher",
+      "crew": "HMP",
+      "born": 1409,
+      "joe": false
+     },
+     {
+      "name": "OOOOIE",
+      "style": "pixo+blockbuster",
+      "crew": "HMP",
+      "born": 1410,
+      "joe": false
+     },
+     {
+      "name": "DVAAAS",
+      "style": "anti+stencil+wildstyle+tag+softie",
+      "crew": "ABC",
+      "born": 1411,
+      "joe": false
+     }
+    ]
+   },
+   "joe": 1439,
+   "k_in": 11294
   }
  ]
 }
